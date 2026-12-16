@@ -10,7 +10,42 @@
   <rights>All rights reserved 2026, 小米里的大麦</rights>
   <subtitle>后端开发 · C++ · Linux</subtitle>
   <title>小米里的大麦</title>
-  <updated>2026-09-30T16:00:00.000Z</updated>
+  <updated>2026-11-20T02:10:00.000Z</updated>
+  <entry>
+    <author>
+      <name>小米里的大麦</name>
+    </author>
+    <category term="灵光荟萃" scheme="https://www.minbit.top/categories/%E7%81%B5%E5%85%89%E8%8D%9F%E8%90%83/"/>
+    <category term="工具" scheme="https://www.minbit.top/tags/%E5%B7%A5%E5%85%B7/"/>
+    <category term="TTS" scheme="https://www.minbit.top/tags/TTS/"/>
+    <id>https://www.minbit.top/posts/16773.html</id>
+    <link href="https://www.minbit.top/posts/16773.html"/>
+    <published>2026-11-11T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="在-Windows-上本地部署-Breeze-TTS-2（Q8-0-量化版）">在 Windows 上本地部署 Breeze-TTS-2（Q8_0 量化版）</h1>
+<blockquote>
+<p><a href="https://www.xiaohongshu.com/explore/6add59e20000000033033674?xsec_token=CByCatnEH85]]>
+    </summary>
+    <title>本地部署 Breeze-TTS-2</title>
+    <updated>2026-11-20T02:10:00.000Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>小米里的大麦</name>
+    </author>
+    <category term="AI" scheme="https://www.minbit.top/categories/AI/"/>
+    <category term="Skills" scheme="https://www.minbit.top/tags/Skills/"/>
+    <category term="工具" scheme="https://www.minbit.top/tags/%E5%B7%A5%E5%85%B7/"/>
+    <id>https://www.minbit.top/posts/60491.html</id>
+    <link href="https://www.minbit.top/posts/60491.html"/>
+    <published>2026-07-29T16:00:00.000Z</published>
+    <summary>
+      <![CDATA[<h1 id="Anthropic-Skills、Matt-Pocock-Skills-与-Superpowers-三大热门-Agent-Skills-仓库怎么选？">Anthropic Skills、Matt Pocock Skills 与 Superpowers 三大热门 Agent Skills 仓库怎么选？</h1>
+<p>如果你最近在折腾 Claude Code、Codex、Hermes]]>
+    </summary>
+    <title>Anthropic Skills、Matt Pocock Skills 与 Superpowers 三大热门 Agent Skills 仓库怎么选？</title>
+    <updated>2026-11-15T02:00:00.000Z</updated>
+  </entry>
   <entry>
     <author>
       <name>小米里的大麦</name>
@@ -22,9 +57,9 @@
     <link href="https://www.minbit.top/posts/64570.html"/>
     <published>2026-07-22T16:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>中望软件 - 实习那些事</h1>
+      <![CDATA[<h1 id="中望软件-实习那些事">中望软件 - 实习那些事</h1>
 <blockquote>
-<p>前情提要：中望软件这家公司非常不错！我感觉员工幸福度很高！然后为什么我的实习记录相比陕西天权更少和更精简？我想……应该是因为：在中望的任务比较单一，很长时间都在做一件事或者相关的事，而陕西天权隔几天任务就会变，相对来说，任务是丰富多彩且有趣味的；再者就是，在中望每周四上午都会固定地开组会/周会，我直接修改“周报记录”变成实]]>
+<p>前情提要：中望软件这家公司非常不错！我感觉员工幸福度很高！然后为什么我的实习记录相比陕西天权更少和更精简？我想……应该是因为：在中望的任务比较单一，很长时间都在做一件事或者相关的事，而陕西天权隔几天任务就会变，相对来说，任务是丰富多彩且有趣味的；再者就是，在中望每周四上午都会固定地开组会/周]]>
     </summary>
     <title>中望软件-实习那些事</title>
     <updated>2026-09-30T16:00:00.000Z</updated>
@@ -39,9 +74,9 @@
     <link href="https://www.minbit.top/posts/42424.html"/>
     <published>2026-06-24T16:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>Python 包管理的新王 —— uv</h1>
+      <![CDATA[<h1 id="Python-包管理的新王-——-uv">Python 包管理的新王 —— uv</h1>
 <blockquote>
-<p>在之前的文章中我也多次提到 uv，但是我之前的认识太片面，现在回过头来看，有必要从头把 uv 的定位、安装方式、与 pip 的关系以及虚拟环境管理这些核心问题系统性地梳理一遍，帮助自己和读者建立一个清晰、准确的认知框架。普通开发者（尤其是 Windows 用户），推荐使用 standalone 方式安装 uv]]>
+<p>在之前的文章中我也多次提到 uv，但是我之前的认识太片面，现在回过头来看，有必要从头把 uv 的定位、安装方式、与 pip 的关系以及虚拟环境管理这些核心问题系统性地梳理一遍，帮助自己和读者建立一个清晰、准确的认知框架。普通开发者（尤其是 Windows 用户]]>
     </summary>
     <title>Python 包管理的新王 —— uv</title>
     <updated>2026-06-26T02:10:00.000Z</updated>
@@ -57,7 +92,7 @@
     <link href="https://www.minbit.top/posts/16945.html"/>
     <published>2026-06-23T16:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>实习总结</h1>
+      <![CDATA[<h1 id="实习总结">实习总结</h1>
 <blockquote>
 <p>2026.04 – 2026.06，在陕西航天宏图 / 天权时空的空天产品研发部待了大约两个月。这篇是我自己对这段经历的整理，也方便以后翻看。</p>
 </blockquote>
@@ -66,8 +101,7 @@
 <thead>
 <tr>
 <th>项目</th>
-<th>内容</th>
-</tr>]]>
+<th>内容</]]>
     </summary>
     <title>陕西天权-实习总结</title>
     <updated>2026-06-29T16:00:00.000Z</updated>
@@ -83,9 +117,9 @@
     <link href="https://www.minbit.top/posts/4952.html"/>
     <published>2026-05-31T16:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>PowerShell 7 + Oh My Posh 终端美化指南</h1>
+      <![CDATA[<h1 id="PowerShell-7-Oh-My-Posh-终端美化指南">PowerShell 7 + Oh My Posh 终端美化指南</h1>
 <h2 id="1-前言">1. 前言</h2>
-<p>Windows 自带的 PowerShell 5.1 功能有限，界面也比较朴素。通过安装 <strong>PowerShell 7</strong> 和 <strong>Oh My Posh</strong>，我们可以获得一个更强大、更美观的终端环境。</p>]]>
+<p>Windows 自带的 PowerShell 5.1 功能有限，界面也比较朴素。通过安装 <strong>PowerShell 7</strong> 和 <strong>Oh My Pos]]>
     </summary>
     <title>PowerShell 7 + Oh My Posh 终端美化指南</title>
     <updated>2026-06-03T02:10:00.000Z</updated>
@@ -155,10 +189,9 @@
     <link href="https://www.minbit.top/posts/39766.html"/>
     <published>2026-04-26T16:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>匿踪：从 Proton Pass 开始</h1>
+      <![CDATA[<h1 id="匿踪：从-Proton-Pass-开始">匿踪：从 Proton Pass 开始</h1>
 <blockquote>
-<p>这篇文章应该早就应该出现了，但是由于本人太懒，直到现在才发出来 🤪，Proton mail 我已使用一年之久，<strong>免费、安全、稳定、可靠、值得信赖！</strong> 我的许多付费、重要的服务全面由它接管，好了，废话不多说，我们直接开始！</p>
-<p>我们在使用互联网服务时，经常需要用邮箱注册]]>
+<p>这篇文章应该早就应该出现了，但是由于本人太懒，直到现在才发出来 🤪，Proton mail 我已使用一年之久，<strong>免费、安全、稳定、可靠、值得信赖！</strong> 我的许多付费、重要的服务全面由它接管，好了，废话不多说，我们直接开始！</p>]]>
     </summary>
     <title>匿踪：从 Proton Pass 开始</title>
     <updated>2026-04-27T02:10:00.000Z</updated>
@@ -168,19 +201,19 @@
       <name>小米里的大麦</name>
     </author>
     <category term="AI" scheme="https://www.minbit.top/categories/AI/"/>
-    <category term="AI" scheme="https://www.minbit.top/tags/AI/"/>
-    <category term="工具" scheme="https://www.minbit.top/tags/%E5%B7%A5%E5%85%B7/"/>
     <category term="Skills" scheme="https://www.minbit.top/tags/Skills/"/>
+    <category term="工具" scheme="https://www.minbit.top/tags/%E5%B7%A5%E5%85%B7/"/>
+    <category term="AI" scheme="https://www.minbit.top/tags/AI/"/>
     <category term="Claude" scheme="https://www.minbit.top/tags/Claude/"/>
     <id>https://www.minbit.top/posts/8568.html</id>
     <link href="https://www.minbit.top/posts/8568.html"/>
     <published>2026-04-23T16:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>我的 CC Skills 技能清单</h1>
+      <![CDATA[<h1 id="我的-CC-Skills-技能清单">我的 CC Skills 技能清单</h1>
 <blockquote>
 <p>这篇文章记录了我日常安装和使用的 Claude Code (CC) Skills。这些技能按照使用场景主要分为 <strong>推荐全局安装</strong> 和 <strong>按项目按需安装</strong> 两类。</p>
 </blockquote>
-<h2 id="1-安装方式说明">1. 安装方式说明<]]>
+<h2 i]]>
     </summary>
     <title>我的 CC Skills 技能清单</title>
     <updated>2026-06-05T02:00:00.000Z</updated>
@@ -197,9 +230,9 @@
     <link href="https://www.minbit.top/posts/14416.html"/>
     <published>2026-04-14T04:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>WSL 的安装、配置与使用</h1>
+      <![CDATA[<h1 id="WSL-的安装、配置与使用">WSL 的安装、配置与使用</h1>
 <h2 id="1-什么是-WSL？">1. 什么是 WSL？</h2>
-<p>WSL 全称 Windows Subsystem for Linux，是微软为 Windows 提供的一个轻量级虚拟化环境。简单来说，它 <strong>不用装双系统，不用开臃肿的传统虚拟机</strong>，就能在 Windows 里直接跑原生 Linux 环境（默认发行]]>
+<p>WSL 全称 Windows Subsystem for Linux，是微软为 Windows 提供的一个轻量级虚拟化环境。简单来说，它 <strong>不用装双系统，不用开臃肿的传统虚拟机</strong>，就能在 Windows 里]]>
     </summary>
     <title>WSL 的安装、配置与使用</title>
     <updated>2026-06-02T04:00:00.000Z</updated>
@@ -236,12 +269,11 @@
     <link href="https://www.minbit.top/posts/23257.html"/>
     <published>2026-03-12T04:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>网络线路科普：直连、中转、专线到底有啥区别？</h1>
+      <![CDATA[<h1 id="网络线路科普：直连、中转、专线到底有啥区别？">网络线路科普：直连、中转、专线到底有啥区别？</h1>
 <blockquote>
 <p>买机场/VPN/VPS 时，经常看到 “CN2 线路”、“IPLC 专线”、“BGP 中转” 这些词，到底是什么意思？今天我们就来聊聊这些线路的区别，帮你选到最适合自己的 🤪</p>
 </blockquote>
-<h2 id="1-什么是-“线路”？">1. 什么是 “线路”？</h2>
-<p>在深入]]>
+<h2 id="1-什么是-“线路]]>
     </summary>
     <title>网络线路科普：直连、中转、专线到底有啥区别？</title>
     <updated>2026-03-15T04:00:00.000Z</updated>
@@ -258,12 +290,12 @@
     <link href="https://www.minbit.top/posts/60185.html"/>
     <published>2026-03-01T04:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>为什么你的网这么慢？—— 网络常识从入门到放弃</h1>
+      <![CDATA[<h1 id="为什么你的网这么慢？——-网络常识从入门到放弃">为什么你的网这么慢？—— 网络常识从入门到放弃</h1>
 <blockquote>
 <p>很多网络概念听起来很 technical，但其实它们直接影响我们的日常上网体验。</p>
 </blockquote>
 <h2 id="1-带宽-——-网络的-“马路宽度”">1. 带宽 —— 网络的 “马路宽度”</h2>
-<p><strong>带宽</strong> 决定了单位时间内能传输多少数据，]]>
+<p><strong]]>
     </summary>
     <title>为什么你的网这么慢？—— 网络常识从入门到放弃</title>
     <updated>2026-03-01T04:00:00.000Z</updated>
@@ -280,11 +312,11 @@
     <link href="https://www.minbit.top/posts/32075.html"/>
     <published>2026-02-11T16:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>3x-ui 搭配避坑指南：协议、传输、安全怎么选？</h1>
+      <![CDATA[<h1 id="3x-ui-搭配避坑指南：协议、传输、安全怎么选？">3x-ui 搭配避坑指南：协议、传输、安全怎么选？</h1>
 <h2 id="1-协议、传输、安全是什么？">1. 协议、传输、安全是什么？</h2>
 <p>在深入了解各种搭配之前，我们先搞清楚三个基本概念：</p>
 <h3 id="1-协议-——-数据的-“打包方式”">1. 协议 —— 数据的 “打包方式”</h3>
-<p>协议决定了数据怎么打包、怎么传输。目前主流的协议有：</p>]]>
+<p>]]>
     </summary>
     <title>3x-ui 搭配避坑指南：协议、传输、安全怎么选？</title>
     <updated>2026-04-16T02:10:00.000Z</updated>
@@ -302,12 +334,11 @@
     <link href="https://www.minbit.top/posts/13131.html"/>
     <published>2026-01-31T16:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>一台服务器 / VPS  的玩法：1Panel 面板与 3x-ui 的完美融合</h1>
+      <![CDATA[<h1 id="一台服务器-VPS-的玩法：1Panel-面板与-3x-ui-的完美融合">一台服务器 / VPS  的玩法：1Panel 面板与 3x-ui 的完美融合</h1>
 <blockquote>
 <p>本期带来的是一台美国轻量规格-4H4G 30M 的云服务器，系统：Ubuntu 22.04。</p>
 </blockquote>
-<h2 id="1-准备工作">1. 准备工作</h2>
-<p>更新源保证安装最新版，再自动安装「下载、编辑、代码管理、解压缩、网络防护」全]]>
+<h2 id="1-准备工作">1. 准备工作</h2>]]>
     </summary>
     <title>一台服务器 / VPS 的玩法：1Panel 面板与 3x-ui 的完美融合</title>
     <updated>2026-02-01T02:10:00.000Z</updated>
@@ -323,12 +354,11 @@
     <link href="https://www.minbit.top/posts/62197.html"/>
     <published>2026-01-24T05:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>我使用的 Obsidian 插件</h1>
+      <![CDATA[<h1 id="我使用的-Obsidian-插件">我使用的 Obsidian 插件</h1>
 <blockquote>
 <ul>
 <li><strong>Style Settings</strong>：主题/插件 CSS 变量的“控制面板”，负责外观可调。</li>
-<li><strong>Contextual Typography</strong>：给预览模式的内容元素加标记，增强排版可控性。</li>
-<li><strong>Bann]]>
+<li><strong>Contextual Typography</strong>：给预览模式的内容元素加标记，增强排版可控性。]]>
     </summary>
     <title>实用的 Obsidian 的插件</title>
     <updated>2026-01-24T05:00:00.000Z</updated>
@@ -343,9 +373,8 @@
     <link href="https://www.minbit.top/posts/50073.html"/>
     <published>2026-01-14T16:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>解决 Gemini “出了点问题” 的小技巧：Google 搜索永不过时</h1>
-<p>我一直很喜欢 Google 搜索引擎——干净、无广告、直击核心内容。最近却在 Gemini 上遇到了麻烦：每次打开都提示“出了点问题”。之前我的谷歌账户也出现过类似情况，后来莫名其妙就自己好了，但是这次我发现不管我怎么操作都是“出了点问题”，我就很费解。</p>
-<p><img src="https:]]>
+      <![CDATA[<h1 id="解决-Gemini-“出了点问题”-的小技巧：Google-搜索永不过时">解决 Gemini “出了点问题” 的小技巧：Google 搜索永不过时</h1>
+<p>我一直很喜欢 Google 搜索引擎——干净、无广告、直击核心内容。最近却在 Gemini 上遇到了麻烦：每次打开都提示“出了点问题”。之前我的谷歌账户也出现过类似情况，后来莫名其妙就自己好了，但是这次我发现不管我怎么]]>
     </summary>
     <title>解决 Gemini “出了点问题”</title>
     <updated>2026-01-15T02:10:00.000Z</updated>
@@ -360,54 +389,13 @@
     <link href="https://www.minbit.top/posts/29133.html"/>
     <published>2026-01-03T16:00:00.000Z</published>
     <summary>
-      <![CDATA[<h1>C/C++ 操作 MySQL</h1>
+      <![CDATA[<h1 id="C-C-操作-MySQL">C/C++ 操作 MySQL</h1>
 <h2 id="1-准备工作">1. 准备工作</h2>
 <h3 id="1-环境准备">1. 环境准备</h3>
 <p><strong>安装 MySQL 的 C 语言客户端开发库（包含头文件和链接库）：</strong></p>
-<figure class="highlight bash"><table><tr><td class="gutter"]]>
+<figure class="highlight bash"><table><tr>]]>
     </summary>
     <title>19 C/C++ 操作 MySQL</title>
     <updated>2026-01-05T02:10:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>小米里的大麦</name>
-    </author>
-    <category term="历程" scheme="https://www.minbit.top/categories/%E5%8E%86%E7%A8%8B/"/>
-    <category term="历程" scheme="https://www.minbit.top/tags/%E5%8E%86%E7%A8%8B/"/>
-    <id>https://www.minbit.top/posts/22243.html</id>
-    <link href="https://www.minbit.top/posts/22243.html"/>
-    <published>2025-12-31T16:00:00.000Z</published>
-    <summary>
-      <![CDATA[<h1>2025 年度总结</h1>
-<p>这一年过的很快，快到什么程度呢，一句话总结：原来一个人忙起来，真是度年如日！来看看我这一年做了什么吧：</p>
-<h2 id="时间回溯-｜-年度进度条加载中">时间回溯 ｜ 年度进度条加载中</h2>
-<h3 id="1-月-3-月">1 月 ~ 3 月</h3>
-<p>这三个月，算是我 2025 年的“缓冲期”。简单生活，简单学习，没有产出也没有成果]]>
-    </summary>
-    <title>2025 年度总结</title>
-    <updated>2025-12-31T16:00:00.000Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>小米里的大麦</name>
-    </author>
-    <category term="MySQL" scheme="https://www.minbit.top/categories/MySQL/"/>
-    <category term="MySQL" scheme="https://www.minbit.top/tags/MySQL/"/>
-    <id>https://www.minbit.top/posts/5909.html</id>
-    <link href="https://www.minbit.top/posts/5909.html"/>
-    <published>2025-12-28T16:00:00.000Z</published>
-    <summary>
-      <![CDATA[<h1>MySQL 用户管理</h1>
-<h2 id="1-用户">1. 用户</h2>
-<h3 id="1-查看用户信息">1. 查看用户信息</h3>
-<p>MySQL 8 的用户信息主要在 <strong><code>mysql.user</code></strong> 表里。常用几种方式：</p>
-<ul>
-<li><strong>查所有用户：</strong></li>
-</ul>
-<f]]>
-    </summary>
-    <title>18 MySQL 用户管理</title>
-    <updated>2025-12-29T02:10:00.000Z</updated>
   </entry>
 </feed>

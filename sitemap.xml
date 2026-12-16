@@ -2,6 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://www.minbit.top/about/</loc>
+    
+    <lastmod>2026-12-16</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/privacy/</loc>
+    
+    <lastmod>2026-12-16</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://www.minbit.top/posts/43509.html</loc>
     
     <lastmod>2026-12-08</lastmod>
@@ -11,16 +29,52 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/link/index.html</loc>
+    <loc>https://www.minbit.top/posts/16773.html</loc>
     
-    <lastmod>2026-10-05</lastmod>
+    <lastmod>2026-11-20</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   
   <url>
-    <loc>https://www.minbit.top/charts/index.html</loc>
+    <loc>https://www.minbit.top/posts/60491.html</loc>
+    
+    <lastmod>2026-11-15</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/music/</loc>
+    
+    <lastmod>2026-11-04</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/site-nav/</loc>
+    
+    <lastmod>2026-11-04</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/charts/</loc>
+    
+    <lastmod>2026-11-04</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/link/</loc>
     
     <lastmod>2026-10-05</lastmod>
     
@@ -74,15 +128,6 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/about/index.html</loc>
-    
-    <lastmod>2026-06-03</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://www.minbit.top/posts/4952.html</loc>
     
     <lastmod>2026-06-03</lastmod>
@@ -110,7 +155,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/air-conditioner/index.html</loc>
+    <loc>https://www.minbit.top/air-conditioner/</loc>
     
     <lastmod>2026-05-16</lastmod>
     
@@ -200,24 +245,6 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/manifest.json</loc>
-    
-    <lastmod>2026-02-09</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/site-nav/index.html</loc>
-    
-    <lastmod>2026-02-09</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://www.minbit.top/posts/13131.html</loc>
     
     <lastmod>2026-02-01</lastmod>
@@ -263,7 +290,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/categories/index.html</loc>
+    <loc>https://www.minbit.top/categories/</loc>
     
     <lastmod>2026-01-01</lastmod>
     
@@ -398,15 +425,6 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/posts/31539.html</loc>
-    
-    <lastmod>2025-11-25</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
     <loc>https://www.minbit.top/posts/21475.html</loc>
     
     <lastmod>2025-11-24</lastmod>
@@ -443,7 +461,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/comments/index.html</loc>
+    <loc>https://www.minbit.top/comments/</loc>
     
     <lastmod>2025-11-16</lastmod>
     
@@ -452,7 +470,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/album/index.html</loc>
+    <loc>https://www.minbit.top/album/</loc>
     
     <lastmod>2025-11-16</lastmod>
     
@@ -470,7 +488,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/CampusMoments/index.html</loc>
+    <loc>https://www.minbit.top/CampusMoments/</loc>
     
     <lastmod>2025-11-15</lastmod>
     
@@ -614,7 +632,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/posts/19289.html</loc>
+    <loc>https://www.minbit.top/posts/9972.html</loc>
     
     <lastmod>2025-10-11</lastmod>
     
@@ -623,7 +641,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/posts/9972.html</loc>
+    <loc>https://www.minbit.top/posts/19289.html</loc>
     
     <lastmod>2025-10-11</lastmod>
     
@@ -749,7 +767,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/dailyPhoto/index.html</loc>
+    <loc>https://www.minbit.top/dailyPhoto/</loc>
     
     <lastmod>2025-08-17</lastmod>
     
@@ -776,7 +794,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/fcircle/index.html</loc>
+    <loc>https://www.minbit.top/fcircle/</loc>
     
     <lastmod>2025-08-11</lastmod>
     
@@ -947,7 +965,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/tags/index.html</loc>
+    <loc>https://www.minbit.top/tags/</loc>
     
     <lastmod>2025-06-13</lastmod>
     
@@ -956,7 +974,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/music/index.html</loc>
+    <loc>https://www.minbit.top/essay/</loc>
     
     <lastmod>2025-06-13</lastmod>
     
@@ -965,25 +983,7 @@
   </url>
   
   <url>
-    <loc>https://www.minbit.top/josn/music.json</loc>
-    
-    <lastmod>2025-06-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/essay/index.html</loc>
-    
-    <lastmod>2025-06-13</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/CompetitionRelated/index.html</loc>
+    <loc>https://www.minbit.top/CompetitionRelated/</loc>
     
     <lastmod>2025-06-13</lastmod>
     
@@ -1336,225 +1336,232 @@
 
   <url>
     <loc>https://www.minbit.top/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
   
   <url>
-    <loc>https://www.minbit.top/tags/C/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/tags/STL/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/tags/IO/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/tags/%E7%AE%97%E6%B3%95/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/tags/%E7%BA%BF%E7%A8%8B/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/tags/AI/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <loc>https://www.minbit.top/tags/Skills/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/%E5%B7%A5%E5%85%B7/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.minbit.top/tags/Git/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/tags/Skills/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <loc>https://www.minbit.top/tags/AI/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/Claude/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.minbit.top/tags/MySQL/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <loc>https://www.minbit.top/tags/git/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/C/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/STL/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/IO/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/%E7%AE%97%E6%B3%95/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/%E7%BA%BF%E7%A8%8B/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/Linux/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/%E8%BF%9B%E7%A8%8B/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/%E5%9C%B0%E5%9D%80%E7%A9%BA%E9%97%B4/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/VS-Code/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/%E7%AE%A1%E9%81%93/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/%E4%BF%A1%E5%8F%B7/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/%E7%BD%91%E7%BB%9C/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/tags/%E5%AE%9E%E4%B9%A0/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/tags/ZWSOFT/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/CMake/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.minbit.top/tags/%E9%99%95%E8%A5%BF%E5%A4%A9%E6%9D%83/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <loc>https://www.minbit.top/tags/MySQL/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/Python/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/WSL/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/Obsidian/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/%E5%AE%9E%E4%B9%A0/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/%E9%99%95%E8%A5%BF%E5%A4%A9%E6%9D%83/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/ZWSOFT/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/Redis/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/%E5%8E%86%E7%A8%8B/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/%E6%B6%A8%E7%9F%A5%E8%AF%86/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/tags/Terminal/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://www.minbit.top/tags/%E7%BD%91%E7%AB%99/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/tags/%E9%82%AE%E7%AE%B1/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/TTS/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/Terminal/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/tags/%E7%BD%91%E7%AB%99/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
@@ -1562,85 +1569,85 @@
 
   
   <url>
-    <loc>https://www.minbit.top/categories/C/</loc>
-    <lastmod>2026-10-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://www.minbit.top/categories/AI/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/categories/Git/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.minbit.top/categories/MySQL/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <loc>https://www.minbit.top/categories/C/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/categories/Linux/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.minbit.top/categories/OFFER/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <loc>https://www.minbit.top/categories/MySQL/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/categories/Obsidian/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://www.minbit.top/categories/Python/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <loc>https://www.minbit.top/categories/OFFER/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/categories/Redis/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://www.minbit.top/categories/Python/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/categories/%E5%8E%86%E7%A8%8B/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/categories/%E7%81%B5%E5%85%89%E8%8D%9F%E8%90%83/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
     <loc>https://www.minbit.top/categories/%E7%BD%91%E7%AB%99/</loc>
-    <lastmod>2026-10-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
